@@ -1,0 +1,6 @@
+{
+  "name": "Fayl2APK",
+  "description": "HTML, ZIP va PDF fayllarini cheksiz ravishda haqiqiy Android APK ilovalariga yig'ib beruvchi oflayn studiya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
